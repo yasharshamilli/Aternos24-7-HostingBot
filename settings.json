@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "qaqa-ondn.aternos.me:14695",
+    "port": 14695,
     "version": "",
     "try-creative": false
   },
